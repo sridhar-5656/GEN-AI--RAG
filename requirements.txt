@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+langchain-tavily
+langchain-chroma
+chromadb
+google-genai
+pypdf
+python-dotenv
